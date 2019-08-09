@@ -125,6 +125,9 @@ All these API refers URLs section and indicated with SNo and provides Request & 
 * Note on both command , navigate to MongoDB installation folder
 
 
+### Diagram
+![Architecture](C:\Users\ap301151\Desktop\Diagram.jpg)
+
   
 
 
