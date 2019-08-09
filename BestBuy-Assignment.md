@@ -126,7 +126,7 @@ All these API refers URLs section and indicated with SNo and provides Request & 
 
 
 ### Diagram
-![Architecture](C:\Users\ap301151\Desktop\Diagram.jpg)
+![Architecture Diagram](https://github.com/swamy501/bestbuyassignment/blob/master/Diagram.JPG)
 
   
 
